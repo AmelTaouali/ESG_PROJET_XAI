@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gestionnaire de dépenses - Vanilla JS + Ionic</title>
+
+  <!-- Ionic Core CSS (CDN) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@ionic/core/css/ionic.bundle.css"/>
+
+  <!-- Styles personnalisés -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <ion-app>
+    <ion-header>
+      <ion-toolbar>
+        <ion-title>Gestionnaire de dépenses</ion-title>
+      </ion-toolbar>
+    </ion-header>
+
+    <ion-content class="ion-padding">
+      <!-- Formulaire d'ajout -->
+      <ion-card>
+        <ion-card-header>
+          <ion-card-title>Ajouter une dépense</ion-card-title>
+        </ion-card-header>
+        <ion-card-content>
+          <ion-item>
+            <ion-label position="stacked">Intitulé</ion-label>
+            <ion-input id="inputTitle" placeholder="Ex : Déjeuner"></ion-input>
+          </ion-item>
+
+          <ion-item>
+            <ion-label position="stacked">Montant (€)</ion-label>
+            <ion-input id="inputAmount" type="number" placeholder="Ex : 12.50"></ion-input>
+          </ion-item>
+
+          <ion-item>
+            <ion-label position="stacked">Catégorie</ion-label>
+            <ion-select id="inputCategory" placeholder="Choisir une catégorie">
+              <ion-select-option value="alimentation">Alimentation</ion-select-option>
+              <ion-select-option value="transport">Transport</ion-select-option>
+              <ion-select-option value="loisirs">Loisirs</ion-select-option>
+              <ion-select-option value="sante">Santé</ion-select-option>
+              <ion-select-option value="education">Éducation</ion-select-option>
+              <ion-select-option value="autres">Autres</ion-select-option>
+            </ion-select>
+          </ion-item>
+
+          <div style="margin-top:12px; display:flex; gap:8px;">
+            <ion-button id="btnAdd" expand="block">Ajouter</ion-button>
+            <ion-button id="btnClearAll" color="danger" expand="block">Effacer toutes</ion-button>
+          </div>
+        </ion-card-content>
+      </ion-card>
+
+      <!-- Total -->
+      <div class="total-row">
+        <ion-badge color="primary">Total: <span id="totalAmount">0.00</span> €</ion-badge>
+      </div>
+
+      <!-- Liste des dépenses -->
+      <ion-list id="expensesList">
+        <!-- Les cartes de dépenses seront injectées ici -->
+      </ion-list>
+
+    </ion-content>
+  </ion-app>
+
+  <!-- Ionic Core JS (CDN) -->
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.esm.js"></script>
+  <script nomodule src="https://cdn.jsdelivr.net/npm/@ionic/core/dist/ionic/ionic.js"></script>
+
+  <!-- Notre script -->
+  <script src="app.js"></script>
+</body>
+</html>

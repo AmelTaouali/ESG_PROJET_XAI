@@ -1,0 +1,57 @@
+/* Styles fournis et complémentaires (basés sur le TP) */
+.category-alimentation { --ion-color-primary: #4CAF50; }
+.category-transport { --ion-color-primary: #2196F3; }
+.category-loisirs { --ion-color-primary: #FF9800; }
+.category-sante { --ion-color-primary: #F44336; }
+.category-education { --ion-color-primary: #9C27B0; }
+.category-autres { --ion-color-primary: #607D8B; }
+
+.category-badge {
+  font-size: 0.75rem;
+  padding: 4px 8px;
+  border-radius: 12px;
+  margin-right: 10px;
+  display: inline-block;
+}
+
+/* Mise en page */
+.total-row {
+  margin: 12px 0;
+}
+
+/* Carte dépense : espacement */
+.expense-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+}
+
+/* Intitulé + montant */
+.expense-main {
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+/* Boutons d'action */
+.expense-actions {
+  display:flex;
+  gap:8px;
+  align-items:center;
+}
+
+/* petit 'x' */
+.small-x {
+  border-radius: 50%;
+  width:28px;
+  height:28px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  cursor:pointer;
+  border: none;
+  background: transparent;
+  font-weight: bold;
+}
